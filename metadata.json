@@ -1,0 +1,6 @@
+{
+  "name": "GNJ Hardware Services",
+  "description": "Premium multi-page corporate website for hardware products, network setup, server maintenance, AMC services, and IT logistics support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
